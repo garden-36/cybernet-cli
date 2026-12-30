@@ -1,0 +1,33 @@
+# Build & CMake artifacts
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+Makefile
+
+# Compiled binaries & object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.msi
+
+# IDEs & OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+[Dd]esktop.ini
+*.log
