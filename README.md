@@ -4,17 +4,15 @@
 
   <!-- Quick Download Badges -->
   <p>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Download EXE" />
+    <a href="https://github.com/garden-36/cybernet-cli/releases/download/v1.0.0/cybernet-Setup.msi">
+      <img src="https://shields.io" alt="Download MSI" />
     </a>
-    <a href="https://github.com">
+    <a href="https://github.com/garden-36/cybernet-cli/releases/download/v1.0.0/install.ps1">
       <img src="https://shields.io" alt="Download PS1" />
     </a>
   </p>
 
   <p>
-    <img src="https://shields.io" alt="Version" />
-    <img src="https://shields.io" alt="C++20" />
     <img src="https://shields.io" alt="License" />
   </p>
 </div>
@@ -23,7 +21,7 @@
 
 ### 📥 Quick Install (Windows — No Dependencies Required)
 
-* **Standalone Executable:** Download [`cybernet.exe`](https://github.com) and run it directly from any terminal.
+* **Standalone Executable:** Download [`cybernet.msi`](https://github.com/garden-36/cybernet-cli/releases/download/v1.0.0/cybernet-Setup.msi) and run it directly from any terminal.
 * **PowerShell Automated Setup:** Run this one-liner in PowerShell to download `cybernet.exe` and add it to your `PATH`:
   ```powershell
   irm https://github.com | iex
@@ -41,7 +39,7 @@
 ### 🛠️ Build From Source (CMake)
 
 ```bash
-git clone https://github.com
+git clone https://github.com/garden-36/cybernet-cli/releases/
 cd cybernet-cli
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
