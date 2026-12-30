@@ -6,6 +6,9 @@
   <p>
     <a href="https://github.com/garden-36/cybernet-cli/releases/download/v1.0.0/cybernet-Setup.msi">
       <img src="https://shields.io" alt="Download MSI" />
+      </a>
+    <a href="https://github.com/garden-36/cybernet-cli/releases/download/v1.0.0/cybernet.exe">
+      <img src="https://shields.io" alt="Download EXE" />
     </a>
     <a href="https://github.com/garden-36/cybernet-cli/releases/download/v1.0.0/install.ps1">
       <img src="https://shields.io" alt="Download PS1" />
